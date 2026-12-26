@@ -1,18 +1,16 @@
 {
-  "date": "2026-11-19",
-  "extracted_at": "2026-11-19T14:00:02.668478",
-  "TPJ": 0,
-  "TPJ_noms": [],
+  "date": "2026-12-26",
+  "extracted_at": "2026-12-26T14:00:03.155153",
+  "TPJ": 1,
+  "TPJ_noms": [
+    "HESLOUIS Séb"
+  ],
   "TPN": 1,
   "TPN_noms": [
     "SELO Ton"
   ],
-  "OLJ": 1,
-  "OLJ_noms": [
-    "LE MIGNANT Pie"
-  ],
-  "OLN": 1,
-  "OLN_noms": [
-    "LE MIGNANT Pie"
-  ]
+  "OLJ": 0,
+  "OLJ_noms": [],
+  "OLN": 0,
+  "OLN_noms": []
 }
