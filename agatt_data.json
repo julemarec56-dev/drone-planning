@@ -1,18 +1,14 @@
 {
-  "date": "2026-12-28",
-  "extracted_at": "2026-12-28T14:00:52.818245",
-  "TPJ": 1,
-  "TPJ_noms": [
-    "GRIHAULT Ste"
-  ],
+  "date": "2026-12-29",
+  "extracted_at": "2026-12-29T14:00:49.163239",
+  "TPJ": 0,
+  "TPJ_noms": [],
   "TPN": 1,
   "TPN_noms": [
     "HESLOUIS Séb"
   ],
   "OLJ": 0,
   "OLJ_noms": [],
-  "OLN": 1,
-  "OLN_noms": [
-    "GRANDIN Yan"
-  ]
+  "OLN": 0,
+  "OLN_noms": []
 }
